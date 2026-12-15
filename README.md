@@ -8,6 +8,10 @@ The project covers the complete data analytics workflow, from SQL data extractio
 
 **[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/alla.samoilenko/viz/MarketingCampaignPerformanceDashboard_17959764119210/MarketingCampaignPerformanceDashboard)**
 
+## Dashboard Preview
+
+![Marketing Campaign Performance Dashboard](Marketing Campaign Performance Dashboard.png)
+
 ## Tools & Technologies
 
 - SQL (PostgreSQL)
