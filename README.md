@@ -10,7 +10,7 @@ The project covers the complete data analytics workflow, from SQL data extractio
 
 ## Dashboard Preview
 
-![Marketing Campaign Performance Dashboard](Marketing Campaign Performance Dashboard.png)
+![Marketing Campaign Performance Dashboard](dashboard.png)
 
 ## Tools & Technologies
 
